@@ -1,0 +1,10 @@
+[package]
+name = "merkleexercise"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sha2 = "0.10"
+ark-ff = "0.4"
+ark-bn254 = "0.4"
+hex       = "0.4"
